@@ -43,6 +43,24 @@ rmd up init
 rmd status
 ```
 
+## Setup with Claude Code (optional)
+
+The zip also contains `CLAUDE.md` and `.claude/` (an `rmd` skill for [Claude Code](https://claude.com/claude-code)).
+If Claude Code is installed, you can let it run the setup steps above instead of typing them by hand.
+
+```bash
+unzip rmctl-<version>.zip
+cd rmctl-<version>
+claude
+```
+
+Then ask in plain words, e.g. "Install rmd and build AI Hub 2025.1.1".
+
+- **On the server**: start `claude` in the unzipped folder on the server itself.
+- **From your PC**: start `claude` in the unzipped folder on your PC and name the target server. Claude installs and runs `rmd` on the server over SSH or AWS SSM (Session Manager). Claude Code is not needed on the server.
+
+This is optional. The manual steps above work without Claude Code. Remote operation (SSH / SSM) is new and less tested than the manual steps.
+
 ## Upgrade
 
 ```bash
